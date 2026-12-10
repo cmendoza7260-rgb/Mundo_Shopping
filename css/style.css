@@ -87,7 +87,7 @@ button {
 .banner {
     background-image:
         linear-gradient(rgba(45, 15, 28, 0.45), rgba(45, 15, 28, 0.45)),
-        url("/D:/SEMESTRES UTM/5to SEMESTRE/INTERACCION HUMANO-COMPUTADOR/Mundo_Shopping/img/modelos.jpg");
+        url("../img/modelos.jpg");
 
     background-position: center 20%;
     background-size: cover;
