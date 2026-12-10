@@ -1,0 +1,511 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mundo Shopping, tu tienda virtual de ropa y accesorios.">
+    <title>Mundo Shopping | Tienda Virtual</title>
+    <!-- Framework Bulma -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+    <!-- Conexión con CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Conexión con JavaScript -->
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<!-- ENCABEZADO DE LA TIENDA -->
+<header class="encabezado">
+
+    <!-- LOGOTIPO Y NOMBRE -->
+    <div class="logo">
+        <a href="#inicio" aria-label="Mundo Shopping, ir al inicio">
+            MUNDO SHOPPING
+        </a>
+    </div>
+
+    
+<!-- MENU DE NAVEGACION CON BULMA -->
+<nav class="navbar menu" role="navigation" aria-label="Menú principal">
+
+    <div class="navbar-brand">
+        <a class="navbar-item" href="#inicio">
+            <strong>Mundo Shopping</strong>
+        </a>
+    </div>
+
+    <div class="navbar-menu is-active">
+        <div class="navbar-end">
+
+            <a class="navbar-item" href="#inicio">Inicio</a>
+
+            <a class="navbar-item" href="#ropa">Ropa</a>
+
+            <a class="navbar-item" href="#accesorios">Accesorios</a>
+
+            <a class="navbar-item" href="#contacto">Contacto</a>
+
+        </div>
+    </div>
+
+</nav>
+
+
+    <!-- CARRITO DE COMPRAS -->
+    <a href="#carrito" class="boton-carrito"
+       aria-label="Ver carrito de compras">
+        🛒 Carrito
+        <span id="contador-carrito">0</span>
+    </a>
+    <!-- BOTÓN PARA CAMBIAR EL TEMA -->
+<button id="boton-tema" type="button" aria-label="Activar modo oscuro">
+    🌙 Modo oscuro
+</button>
+
+</header>
+
+
+<!-- BANNER PRINCIPAL CON BULMA -->
+<section class="hero is-medium banner" id="inicio">
+
+    <div class="hero-body">
+
+        <div class="container has-text-centered">
+
+            <div class="contenido-banner">
+
+                <h1 class="title is-1">
+    MUNDO SHOPPING
+</h1>
+
+                <p class="subtitle is-4">
+    Tu estilo, tu esencia, tu momento.
+    Descubre las últimas tendencias en moda,
+    ropa, calzado y accesorios.
+</p>
+
+                <a href="#ropa"
+                   class="button is-primary is-medium boton-comprar">
+                    DESCUBRIR COLECCIÓN
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CATEGORIAS DE PRODUCTOS -->
+<section class="categorias" id="categorias">
+
+    <h2>Explora nuestras categorías</h2>
+
+    <div class="lista-categorias">
+
+        <a href="#ropa" class="categoria">
+            <span>👕</span>
+            <h3>Ropa</h3>
+        </a>
+
+        <a href="#accesorios" class="categoria">
+            <span>👜</span>
+            <h3>Accesorios</h3>
+        </a>
+
+        <a href="#calzado" class="categoria">
+            <span>👟</span>
+            <h3>Calzado</h3>
+        </a>
+
+    </div>
+
+</section>
+
+<!-- SECCION DE PRODUCTOS CON BULMA -->
+<section class="section productos" id="ropa">
+
+    <div class="container">
+
+        <h2 class="title is-3 has-text-centered">
+            Nuestros productos destacados
+        </h2>
+
+        <div class="columns is-multiline">
+
+            <!-- PRODUCTO 1 -->
+            <div class="column is-one-third">
+                <article class="card producto">
+                    <div class="card-image">
+                        <figure class="image">
+                            <img src="img/camiseta.jpg" alt="Camiseta moderna para mujer">
+                        </figure>
+                    </div>
+
+                    <div class="card-content has-text-centered">
+                        <h3 class="title is-4">Camiseta moderna</h3>
+                        <p class="subtitle">$15.00</p>
+                        <button class="button is-primary agregar-carrito"
+                            data-nombre="Camiseta moderna"
+                            data-precio="15">
+                            Agregar al carrito
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- PRODUCTO 2 -->
+            <div class="column is-one-third">
+                <article class="card producto">
+                    <div class="card-image">
+                        <figure class="image">
+                            <img src="img/pantalon.jpg" alt="Pantalón de moda">
+                        </figure>
+                    </div>
+
+                    <div class="card-content has-text-centered">
+                        <h3 class="title is-4">Pantalón de moda</h3>
+                        <p class="subtitle">$25.00</p>
+                        <button class="button is-primary agregar-carrito"
+                            data-nombre="Pantalón de moda"
+                            data-precio="25">
+                            Agregar al carrito
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- PRODUCTO 3 -->
+            <div class="column is-one-third">
+                <article class="card producto">
+                    <div class="card-image">
+                        <figure class="image">
+                            <img src="img/bolso.jpg" alt="Bolso elegante">
+                        </figure>
+                    </div>
+
+                    <div class="card-content has-text-centered">
+                        <h3 class="title is-4">Bolso elegante</h3>
+                        <p class="subtitle">$20.00</p>
+                        <button class="button is-primary agregar-carrito"
+                            data-nombre="Bolso elegante"
+                            data-precio="20">
+                            Agregar al carrito
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- SECCION DE ACCESORIOS CON BULMA -->
+<section class="section productos" id="accesorios">
+
+    <div class="container">
+
+        <h2 class="title is-3 has-text-centered">
+            Nuestros accesorios
+        </h2>
+
+        <div class="columns is-multiline">
+
+            <!-- PRODUCTO: BOLSO ELEGANTE -->
+            <div class="column is-one-third">
+                <article class="card producto">
+
+                    <div class="card-image">
+                        <figure class="image">
+                            <img src="img/bolso.jpg"
+                                 alt="Bolso elegante">
+                        </figure>
+                    </div>
+
+                    <div class="card-content has-text-centered">
+                        <h3 class="title is-4">Bolso elegante</h3>
+                        <p class="subtitle">$20.00</p>
+
+                        <button class="button is-primary agregar-carrito"
+                            data-nombre="Bolso elegante"
+                            data-precio="20">
+                            Agregar al carrito
+                        </button>
+                                            </div>
+
+                </article>
+            </div>
+
+<!-- PRODUCTO: CARTERA MODERNA -->
+<div class="column is-one-third">
+    <article class="card producto">
+
+        <div class="card-image">
+            <figure class="image">
+                <img src="img/cartera.jpg"
+                     alt="Cartera moderna">
+            </figure>
+        </div>
+
+        <div class="card-content has-text-centered">
+            <h3 class="title is-4">Cartera moderna</h3>
+            <p class="subtitle">$18.00</p>
+
+            <button class="button is-primary agregar-carrito"
+                data-nombre="Cartera moderna"
+                data-precio="18">
+                Agregar al carrito
+            </button>
+        </div>
+
+    </article>
+</div>
+
+<!-- PRODUCTO: GAFAS DE SOL -->
+<div class="column is-one-third">
+    <article class="card producto">
+
+        <div class="card-image">
+            <figure class="image">
+                <img src="img/gafas.jpg"
+                     alt="Gafas de sol">
+            </figure>
+        </div>
+
+        <div class="card-content has-text-centered">
+            <h3 class="title is-4">Gafas de sol</h3>
+            <p class="subtitle">$12.00</p>
+
+            <button class="button is-primary agregar-carrito"
+                data-nombre="Gafas de sol"
+                data-precio="12">
+                Agregar al carrito
+            </button>
+        </div>
+
+    </article>
+</div>
+
+<!-- PRODUCTO: RELOJ ELEGANTE -->
+<div class="column is-one-third">
+    <article class="card producto">
+
+        <div class="card-image">
+            <figure class="image">
+                <img src="img/reloj.jpg"
+                     alt="Reloj elegante">
+            </figure>
+        </div>
+
+        <div class="card-content has-text-centered">
+            <h3 class="title is-4">Reloj elegante</h3>
+            <p class="subtitle">$30.00</p>
+
+            <button class="button is-primary agregar-carrito"
+                data-nombre="Reloj elegante"
+                data-precio="30">
+                Agregar al carrito
+            </button>
+        </div>
+
+    </article>
+</div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- SECCION DE CALZADO -->
+<section class="section productos" id="calzado">
+
+    <div class="container">
+
+        <h2 class="title is-3 has-text-centered">
+            Nuestra colección de calzado
+        </h2>
+
+        <div class="columns is-multiline">
+
+            <!-- ZAPATOS DEPORTIVOS -->
+            <div class="column is-one-third">
+                <article class="card producto">
+
+                    <div class="card-image">
+                        <figure class="image">
+                            <img src="img/deportivos.jpg"
+                                 alt="Zapatos deportivos">
+                        </figure>
+                    </div>
+
+                    <div class="card-content has-text-centered">
+                        <h3 class="title is-4">Zapatos deportivos</h3>
+                        <p class="subtitle">$35.00</p>
+
+                        <button class="button is-primary agregar-carrito"
+                            data-nombre="Zapatos deportivos"
+                            data-precio="35">
+                            Agregar al carrito
+                        </button>
+                    </div>
+
+                </article>
+            </div>
+
+            <!-- SANDALIAS -->
+            <div class="column is-one-third">
+                <article class="card producto">
+
+                    <div class="card-image">
+                        <figure class="image">
+                            <img src="img/sandalias.jpg"
+                                 alt="Sandalias de moda">
+                        </figure>
+                    </div>
+
+                    <div class="card-content has-text-centered">
+                        <h3 class="title is-4">Sandalias de moda</h3>
+                        <p class="subtitle">$22.00</p>
+
+                        <button class="button is-primary agregar-carrito"
+                            data-nombre="Sandalias de moda"
+                            data-precio="22">
+                            Agregar al carrito
+                        </button>
+                    </div>
+
+                </article>
+            </div>
+
+            <!-- TACONES -->
+            <div class="column is-one-third">
+                <article class="card producto">
+
+                    <div class="card-image">
+                        <figure class="image">
+                            <img src="img/tacones.jpg"
+                                 alt="Tacones elegantes">
+                        </figure>
+                    </div>
+
+                    <div class="card-content has-text-centered">
+                        <h3 class="title is-4">Tacones elegantes</h3>
+                        <p class="subtitle">$40.00</p>
+
+                        <button class="button is-primary agregar-carrito"
+                            data-nombre="Tacones elegantes"
+                            data-precio="40">
+                            Agregar al carrito
+                        </button>
+                    </div>
+
+                </article>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+<!-- CARRITO DE COMPRAS CON BULMA -->
+<section class="section carrito" id="carrito">
+
+    <div class="container">
+
+        <h2 class="title is-3 has-text-centered">
+            Mi carrito de compras
+        </h2>
+
+        <div class="box">
+
+            <div id="lista-carrito" class="content">
+                <p>Tu carrito está vacío.</p>
+            </div>
+
+            <hr>
+
+            <div class="resumen-carrito">
+
+                <h3 class="title is-4">
+                    Total: $<span id="total-carrito">0.00</span>
+                </h3>
+
+                <button type="button"
+                        id="btn-continuar"
+                        class="button is-primary is-medium">
+                    Continuar con la compra
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- DATOS DEL CLIENTE -->
+<section class="datos-cliente" id="contacto">
+
+    <h2>Datos para completar tu pedido</h2>
+
+    <form id="formulario-compra">
+
+        <div class="campo">
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" name="nombre"
+                   placeholder="Escribe tu nombre completo"
+                   required>
+        </div>
+
+        <div class="campo">
+            <label for="correo">Correo electrónico:</label>
+<input type="email" id="correo" name="correo"
+       placeholder="ejemplo@correo.com"
+       required>
+        </div>
+
+        <div class="campo">
+            <label for="telefono">Número de teléfono:</label>
+            <input type="tel" id="telefono" name="telefono"
+                   placeholder="Escribe tu teléfono"
+                   required>
+        </div>
+
+        <div class="campo">
+            <label for="direccion">Dirección de entrega:</label>
+            <textarea id="direccion" name="direccion"
+                      placeholder="Escribe tu dirección completa"
+                      required></textarea>
+        </div>
+
+        <button type="submit">
+            Confirmar pedido
+        </button>
+
+        <p id="mensaje-formulario" role="status"
+           aria-live="polite"></p>
+
+    </form>
+
+</section>
+
+<!-- CONFIRMACION DEL PEDIDO -->
+<section class="confirmacion" id="confirmacion">
+
+    <h2>¡Gracias por comprar en Mundo Shopping!</h2>
+
+    <p id="mensaje-confirmacion">
+        Cuando completes tu pedido, aquí aparecerá
+        la confirmación de tu compra.
+    </p>
+
+</section>
+</body>
+</html>
